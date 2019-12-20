@@ -1,5 +1,3 @@
-Welcome to the mtglm-docs wiki! Let's get you to where you need to go...
-
 # Table of Contents
 
 [Getting Started Guide](https://github.com/Gnome-Lackey/mtglm-docs/wiki/Getting-Started)
