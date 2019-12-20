@@ -93,6 +93,14 @@ yarn build
 
 This command will run `TypeScript build` on the src directory, and output all the files in to a `build` directory. This command is primarily run to make sure the code isn't broken, and to transpile the code for when you deploy the application to your AWS S3 bucket.
 
+##### Run linters
+
+```
+yarn lint
+```
+
+This command will run all linters on the code. This is used too make sure that there are no general JavaScript, TypeScript, and/or React issues in the code. This command is run when committing, and building the code.
+
 ##### Run Web Code
 
 ```
@@ -110,13 +118,5 @@ yarn start:server
 ```
 
 This command will run the mock server. The server will run on `localhost:9001`. Any requests made by the website, that are covered by the `mockserver` code, will be intercepted and handled.
-
-##### Run linters
-
-```
-yarn lint
-```
-
-This command will run all linters on the code. This is used too make sure that there are no general JavaScript, TypeScript, and/or React issues in the code. This command is run when committing, and building the code.
 
 > NOTE: You will need to run both `yarn start:web` and `yarn start:server` in order for the application to run locally.
