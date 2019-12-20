@@ -1,10 +1,19 @@
 # Getting Started
 
+##### Table of Contents  
+* [Application Architecture](#arch)  
+  * [Web Architecture](#webarch)
+    * [Dependencies](#webdeps)
+    * [Folder Structure](#webdirs)
+    * [Commands](#webcmds)
+
 Welcome! So you're looking for a "free" magic the gathering league manager, huh? Well you've come to the right place. Don't worry about the quotes around free, you don't have to pay anything to get all the parts to this app since everything is open source. However, depending upon how many players you have accessing the league manager, on a daily basis, will determine the bill you get from AWS. Yes, you will be using AWS. If that scares you, don't worry I'll go through how to build everything. This is app is free, so is shouldn't surprise you that some assembly is required. Albeit as it may, if it does, well then maybe you should just drop off here...
 
 ...You stayed! Yay! Let's get started.
 
 ## Application Architecture
+
+<a name="arch"/>
 
 The application is split up in to 3 different parts:
 
@@ -22,7 +31,11 @@ All three parts will need to be built and deployed in AWS (I'll go over that lat
 
 ### Web
 
+<a name="webarch"/>
+
 #### Dependencies
+
+<a name="webdeps"/>
 
 The main components for the web are: [TypeScript](https://www.typescriptlang.org/docs/handbook/typescript-in-5-minutes.html), [react v16](https://reactjs.org/), [react router v4](https://reacttraining.com/react-router/web), and [redux](https://redux.js.org/introduction/getting-started). If you don't know what any of these are check out the linked docs, they're great.
 
@@ -35,6 +48,8 @@ We are using commit hooks. Meaning, when you to commit and push changes to the c
 Lastly, we use the `serverless.yml` and `buildspec.yml` files in the root of the application to deploy it to AWS. We'll cover the details of these files later on.
 
 #### Folder Structure
+
+<a name="webdirs"/>
 
 ```
 public/
@@ -65,6 +80,8 @@ buildspec.yml
 ```
 
 #### Commands
+
+<a name="webcmds"/>
 
 If you want to quickly see a list of commands that you can run for the web code just take a look at the `package.json` file in the root directory. You'll find all the possible commands under the `scripts` block.
 
