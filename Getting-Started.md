@@ -118,3 +118,5 @@ yarn lint
 ```
 
 This command will run all linters on the code. This is used too make sure that there are no general JavaScript, TypeScript, and/or React issues in the code. This command is run when committing, and building the code.
+
+> NOTE: You will need to run both `yarn start:web` and `yarn start:server` in order for the application to run locally.
