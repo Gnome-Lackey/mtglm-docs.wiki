@@ -32,7 +32,7 @@ To clone the repos to your computer go to each of the above links, and do the fo
 
 ![clone button](https://i.imgur.com/evDUdUR.png)
 
-2) Click the `copy link` at the end of the url input. This is for SSH, if you don't want to use SSH click on the link above it that says use https and then click the `copy link` at the end of the new input.
+2) Click the `copy link` at the end of the url input. This is for SSH, if you don't want to use SSH click on the link above it that says `Use HTTPS` and then click the `copy link` at the end of the new input.
 
 ![clone modal](https://i.imgur.com/dAnJDvu.png)
 
