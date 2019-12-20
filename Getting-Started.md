@@ -24,4 +24,18 @@ The application is split up in to 3 different parts:
 - Service SDK
   - [mtglm-service-sdk](https://github.com/Gnome-Lackey/mtglm-service-sdk)
 
-All three parts will need to be built and deployed in AWS (I'll go over that later, I promise you). That being said, since this is all open source, feel free to clone the repos and make as many changes as you'd like. It's yours once you've cloned it!
+## Cloning the Repos
+
+To clone the repos to your computer go to each of the above links, and do the following:
+
+1) Click on the big green button:
+![clone button](https://imgur.com/evDUdUR)
+
+2) Click the `copy link` at the end of the url input. This is for SSH, if you don't want to use SSH click on the link above it that says use https and then click the `copy link` at the end of the new input.
+!(clone modal)[https://imgur.com/dAnJDvu]
+
+3) Then in a terminal of your choosing, navigate to a folder you want the code to be copied to, and run `git clone [link copied]`.
+
+4) Enjoy!
+
+> NOTE: Since you'll be cloning all the repos, feel free to make as many changes as you'd like. It's yours once you've cloned it!
