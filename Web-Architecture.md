@@ -1,7 +1,3 @@
-### Web
-
-<a name="webdeps"/>
-
 #### Dependencies
 
 The main components for the web are: [TypeScript](https://www.typescriptlang.org/docs/handbook/typescript-in-5-minutes.html), [react v16](https://reactjs.org/), [react router v4](https://reacttraining.com/react-router/web), and [redux](https://redux.js.org/introduction/getting-started). If you don't know what any of these are check out the linked docs, they're great.
