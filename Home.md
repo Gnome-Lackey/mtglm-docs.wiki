@@ -6,9 +6,9 @@ Let's get you to where you need to go...
 
 [Getting Started Guide](https://github.com/Gnome-Lackey/mtglm-docs/wiki/Getting-Started)
 
-&nbsp;&nbsp;&nbsp;&nbsp;[Application Architecture](https://github.com/Gnome-Lackey/mtglm-docs/wiki/Getting-Started#arch)
+&nbsp;&nbsp;&nbsp;&nbsp;[Application Architecture](https://github.com/Gnome-Lackey/mtglm-docs/wiki/Getting-Started#application-architecture)
 
-&nbsp;&nbsp;&nbsp;&nbsp;[How to Clone the Repos](https://github.com/Gnome-Lackey/mtglm-docs/wiki/Getting-Started#clone)
+&nbsp;&nbsp;&nbsp;&nbsp;[How to Clone the Repos](https://github.com/Gnome-Lackey/mtglm-docs/wiki/Getting-Started#cloning-the-repos)
 
 [Web Architecture](https://github.com/Gnome-Lackey/mtglm-docs/wiki/Web-Architecture)
 
