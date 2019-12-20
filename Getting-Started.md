@@ -1,7 +1,8 @@
-# Getting Started
 
 ##### Table of Contents  
 [Application Architecture](#arch)
+
+# Getting Started
 
 Welcome! So you're looking for a "free" magic the gathering league manager, huh? Well you've come to the right place. Don't worry about the quotes around free, you don't have to pay anything to get all the parts to this app since everything is open source. However, depending upon how many players you have accessing the league manager, on a daily basis, will determine the bill you get from AWS. Yes, you will be using AWS. If that scares you, don't worry I'll go through how to build everything. This is app is free, so is shouldn't surprise you that some assembly is required. Albeit as it may, if it does, well then maybe you should just drop off here...
 
