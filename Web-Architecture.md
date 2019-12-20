@@ -10,7 +10,27 @@ We are using commit hooks. Meaning, when you to commit and push changes to the c
 
 Lastly, we use the `serverless.yml` and `buildspec.yml` files in the root of the application to deploy it to AWS. We'll cover the details of these files later on.
 
-<a name="webdirs"/>
+_List of most important Dependencies:_
+
+```
+"classnames": "^2.2.6",
+"debounce": "^1.2.0",
+"moment": "^2.24.0",
+"query-string": "^6.5.0",
+"react": "^16.8.6",
+"react-dom": "^16.8.6",
+"react-hot-loader": "^4.8.4",
+"react-redux": "^7.0.3",
+"react-router-dom": "^5.0.0",
+"redux": "^4.0.1",
+"redux-actions": "^2.6.5",
+"redux-thunk": "^2.3.0",
+"typescript": "^3",
+"uuid": "^3.3.3",
+"webpack": "^4.30.0"
+```
+
+> NOTE: To see all dependencies used check out the `package.json` file in the root directory of the web repository.
 
 #### Folder Structure
 
@@ -41,8 +61,6 @@ webpack/
 serverless.yml
 buildspec.yml
 ```
-
-<a name="webcmds"/>
 
 #### Commands
 
