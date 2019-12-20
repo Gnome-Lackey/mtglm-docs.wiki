@@ -29,10 +29,10 @@ The application is split up in to 3 different parts:
 To clone the repos to your computer go to each of the above links, and do the following:
 
 1) Click on the big green button:
-![clone button](https://imgur.com/evDUdUR)
+![clone button](https://i.imgur.com/evDUdUR.png)
 
 2) Click the `copy link` at the end of the url input. This is for SSH, if you don't want to use SSH click on the link above it that says use https and then click the `copy link` at the end of the new input.
-!(clone modal)[https://imgur.com/dAnJDvu]
+![clone modal](https://i.imgur.com/dAnJDvu.png)
 
 3) Then in a terminal of your choosing, navigate to a folder you want the code to be copied to, and run `git clone [link copied]`.
 
