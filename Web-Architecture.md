@@ -10,7 +10,7 @@ We are using commit hooks. Meaning, when you to commit and push changes to the c
 
 Lastly, we use the `serverless.yml` and `buildspec.yml` files in the root of the application to deploy it to AWS. We'll cover the details of these files later on.
 
-_List of most important Dependencies:_
+The following is a list of our most _important_ dependencies:
 
 ```
 "classnames": "^2.2.6",
