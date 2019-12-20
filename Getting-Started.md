@@ -85,7 +85,7 @@ buildspec.yml
 
 If you want to quickly see a list of commands that you can run for the web code just take a look at the `package.json` file in the root directory. You'll find all the possible commands under the `scripts` block.
 
-##### Build
+##### Run Build
 
 ```
 yarn build
