@@ -1,6 +1,7 @@
 
 # Table of Contents  
 [Application Architecture](#arch)
+[Cloning the Code](#clone)
 
 # Getting Started
 
@@ -12,7 +13,7 @@ Welcome! So you're looking for a "free" magic the gathering league manager, huh?
 
 ## Application Architecture
 
-The application is split up in to 3 different parts:
+The application is split up in to 3 different parts: the web/FE, the microservices/API/BE, and the service SDK. These three domains work together so you'll need to make sure that you build them, and deploy them together. You can find all the repositories with the appropriate code below.
 
 - Web
   - [mtglm-web](https://github.com/Gnome-Lackey/mtglm-web)
@@ -23,6 +24,8 @@ The application is split up in to 3 different parts:
   - [mtglm-service-season](https://github.com/Gnome-Lackey/mtglm-service-season)
 - Service SDK
   - [mtglm-service-sdk](https://github.com/Gnome-Lackey/mtglm-service-sdk)
+
+<a name="clone"/>
 
 ## Cloning the Repos
 
