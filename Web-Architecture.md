@@ -30,7 +30,7 @@ The following is a list of our most _important_ dependencies:
 "webpack": "^4.30.0"
 ```
 
-> NOTE: To see all dependencies used check out the `package.json` file in the root directory of the web repository.
+> NOTE: To see a list of all our dependencies, check out the `package.json` file in the root directory of the web repository.
 
 #### Folder Structure
 
