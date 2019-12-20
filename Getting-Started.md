@@ -93,7 +93,7 @@ yarn build
 
 This command will run `TypeScript build` on the src directory, and output all the files in to a `build` directory. This command is primarily run to make sure the code isn't broken, and to transpile the code for when you deploy the application to your AWS S3 bucket.
 
-##### Run linters
+##### Run Linters
 
 ```
 yarn lint
