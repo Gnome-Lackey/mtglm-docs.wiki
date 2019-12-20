@@ -1,6 +1,4 @@
-Welcome to the mtglm-docs wiki!
-
-Let's get you to where you need to go...
+Welcome to the mtglm-docs wiki! Let's get you to where you need to go...
 
 # Table of Contents
 
