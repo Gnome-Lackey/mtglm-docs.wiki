@@ -11,9 +11,8 @@ Welcome! So you're looking for a "free" magic the gathering league manager, huh?
 
 ...You stayed! Yay! Let's get started.
 
-## Application Architecture
-
 <a name="arch"/>
+## Application Architecture
 
 The application is split up in to 3 different parts:
 
@@ -29,13 +28,11 @@ The application is split up in to 3 different parts:
 
 All three parts will need to be built and deployed in AWS (I'll go over that later, I promise you). That being said, since this is all open source, feel free to clone the repos and make as many changes as you'd like. It's yours once you've cloned it!
 
+<a name="webarch"/>
 ### Web
 
-<a name="webarch"/>
-
-#### Dependencies
-
 <a name="webdeps"/>
+#### Dependencies
 
 The main components for the web are: [TypeScript](https://www.typescriptlang.org/docs/handbook/typescript-in-5-minutes.html), [react v16](https://reactjs.org/), [react router v4](https://reacttraining.com/react-router/web), and [redux](https://redux.js.org/introduction/getting-started). If you don't know what any of these are check out the linked docs, they're great.
 
@@ -47,9 +44,8 @@ We are using commit hooks. Meaning, when you to commit and push changes to the c
 
 Lastly, we use the `serverless.yml` and `buildspec.yml` files in the root of the application to deploy it to AWS. We'll cover the details of these files later on.
 
-#### Folder Structure
-
 <a name="webdirs"/>
+#### Folder Structure
 
 ```
 public/
@@ -79,9 +75,8 @@ serverless.yml
 buildspec.yml
 ```
 
-#### Commands
-
 <a name="webcmds"/>
+#### Commands
 
 If you want to quickly see a list of commands that you can run for the web code just take a look at the `package.json` file in the root directory. You'll find all the possible commands under the `scripts` block.
 
