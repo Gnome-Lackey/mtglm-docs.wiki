@@ -6,9 +6,9 @@ Additionally, we use nifty tools like [moment.js](https://momentjs.com/docs/) fo
 
 When running the app locally we use [webpack v4](https://webpack.js.org/concepts/) for bundling the application, [webpack-dev-server](https://webpack.js.org/configuration/dev-server/) for serving it (_hot_) on localhost:8080, [debounce](https://github.com/component/debounce#readme) for managing the number of requests a component can make in a given time, and [mockserver](https://github.com/namshi/mockserver) for mocking out any service requests made by the FE.
 
-We are using commit hooks. Meaning, when you to commit and push changes to the code we will run [eslint](https://eslint.org/docs/user-guide/getting-started) and the TypeScript build command to make sure the code you wrote isn't broken. You'll thank us later, trust me, but if you like the wild west then you can turn this off by removing the `pre-commit` block from our `package.json` file in the root directory.
+We are using commit hooks. Meaning, when you commit the code [eslint](https://eslint.org/docs/user-guide/getting-started) and the TypeScript build command will run to make sure the code you wrote isn't broken. You'll thank us later, trust me, but if you like the wild west then you can turn this off by removing the `pre-commit` block from our `package.json` file in the root directory.
 
-Lastly, we use the `serverless.yml` and `buildspec.yml` files in the root of the application to deploy it to AWS. We'll cover the details of these files later on.
+Lastly, we use the `serverless.yml` and `buildspec.yml` files in the root of the application to build out the resources we need, and deploy the code to AWS. We'll cover the details of this later on.
 
 The following is a list of our most _important_ dependencies:
 
@@ -80,7 +80,7 @@ This command will run `TypeScript build` on the src directory, and output all th
 yarn lint
 ```
 
-This command will run all linters on the code. This is used too make sure that there are no general JavaScript, TypeScript, and/or React issues in the code. This command is run when committing, and building the code.
+This command will run all linters on the code. This is used to make sure that there are no general JavaScript, TypeScript, and/or React issues in the code. This command is run when committing, and building the code.
 
 ##### Run Web Code
 
