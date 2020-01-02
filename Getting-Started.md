@@ -8,6 +8,8 @@ Welcome! So you're looking for a "free" magic the gathering league manager, huh?
 
 The application is split up in to 3 different parts: the web/FE, the microservices/API/BE, and the service SDK. These three domains work together so you'll need to make sure that you build them, and deploy them together. You can find all the repositories with the appropriate code below.
 
+- *Infrastructure*
+  - [mtglm-infrastructure](https://github.com/Gnome-Lackey/mtglm-infrastructure)
 - *Web*
   - [mtglm-web](https://github.com/Gnome-Lackey/mtglm-web)
 - *Microservices*
