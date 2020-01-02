@@ -6,7 +6,7 @@ Welcome! So you're looking for a "free" magic the gathering league manager, huh?
 
 ## Application Architecture
 
-The application is split up in to 4 different parts: the AWS CICD project, the web/FE, the microservices/API/BE, and the service SDK. These three domains work together so you'll need to make sure that you build them, and deploy them together. You can find all the repositories with the appropriate code below.
+The application is split up in to four different parts: the CI/CD project, the web/FE, the microservices/API/BE, and the service SDK. These four domains work together so you'll need to make sure that you build them, and deploy them together. You can find all the repositories with the appropriate code below.
 
 - *CI/CD*
   - [mtglm-infrastructure](https://github.com/Gnome-Lackey/mtglm-infrastructure)
