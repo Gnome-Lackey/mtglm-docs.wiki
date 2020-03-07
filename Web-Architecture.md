@@ -4,9 +4,9 @@ The main components for the web are: [TypeScript](https://www.typescriptlang.org
 
 Additionally, we use nifty tools like [moment.js](https://momentjs.com/docs/) for dates, [query-string](https://github.com/sindresorhus/query-string#readme) for handling query strings in service requests, and [classnames](https://github.com/JedWatson/classnames) for conditionally building out classes for HTML elements.
 
-When running the app locally we use [webpack v4](https://webpack.js.org/concepts/) for bundling the application, [webpack-dev-server](https://webpack.js.org/configuration/dev-server/) for serving it (_hot_) on localhost:8080, [debounce](https://github.com/component/debounce#readme) for managing the number of requests a component can make in a given time, and [mockserver](https://github.com/namshi/mockserver) for mocking out any service requests made by the FE.
+When running the app locally we use [webpack v4](https://webpack.js.org/concepts/) for bundling the application, [webpack-dev-server](https://webpack.js.org/configuration/dev-server/) for serving it (_hot_) on localhost:8080, [debounce](https://github.com/component/debounce#readme) for managing the number of requests a component can make at a given time, and [mockserver](https://github.com/namshi/mockserver) for mocking out any service requests made by the FE.
 
-We are using commit hooks. Meaning, when you commit the code [eslint](https://eslint.org/docs/user-guide/getting-started) and the TypeScript build command will run to make sure the code you wrote isn't broken. You'll thank us later, trust me, but if you like the wild west then you can turn this off by removing the `pre-commit` block from our `package.json` file in the root directory.
+We are using commit hooks. Meaning, when you commit the code the [eslint](https://eslint.org/docs/user-guide/getting-started) and TypeScript build commands will run to make sure the code you wrote isn't broken. You'll thank us later, trust me, but if you like the wild west then you can turn this off by removing the `pre-commit` block from our `package.json` file in the root directory.
 
 Lastly, we use the `serverless.yml` and `buildspec.yml` files in the root of the application to build out the resources we need, and deploy the code to AWS. We'll cover the details of this later on.
 
