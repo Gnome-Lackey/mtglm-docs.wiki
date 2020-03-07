@@ -1,4 +1,6 @@
-Welcome! So you're looking for a "free" magic the gathering league manager, huh? Well you've come to the right place. Don't worry about the quotes around free, you don't have to pay anything to get all the parts to this app since everything is open source. However, depending upon how many players you have accessing the league manager, on a daily basis, will determine the bill you get from AWS. Yes, you will be using AWS. If that scares you, don't worry I'll go through how to build everything. This app is free, so it shouldn't surprise you that some assembly is required. Albeit as it may, if it does, well then maybe you should just drop off here...
+Welcome! So you're looking for a "free" magic the gathering league manager, huh? Well you've come to the right place. Don't worry about the quotes around free, you don't have to pay anything to get all the parts to this app. Everything is open source. However, depending upon how many players you have accessing the league manager, on a daily basis, will determine the bill you get from AWS. Don't worry I'll go through how to build everything. It's really easy. Just some light reading and a few lines in the terminal and your there. 
+
+However I know the terminal will scare people, but this app is free, so it shouldn't surprise you that some assembly is required. Albeit as it may, if it does, well then maybe you should just drop off here...
 
 
 
@@ -6,13 +8,13 @@ Welcome! So you're looking for a "free" magic the gathering league manager, huh?
 
 ## Application Architecture
 
-The application is split up in to four different parts: the CI/CD project, the web/FE, the microservices/API/BE, and the service SDK. These four domains work together so you'll need to make sure that you build them, and deploy them together. You can find all the repositories with the appropriate code below.
+The application is split up in to four different parts: the infrastructure project, the web/FE, the API/BE (which is a collection of micro services), and the service SDK. These four domains work together so they'll need to be built, and deployed together. Don't worry, I've got some code to do most of the heavy lifting for you. You can find all the repositories with the appropriate code below.
 
-- *CI/CD*
+- *Infrastructure*
   - [mtglm-infrastructure](https://github.com/Gnome-Lackey/mtglm-infrastructure)
 - *Web*
   - [mtglm-web](https://github.com/Gnome-Lackey/mtglm-web)
-- *Microservices*
+- *API (Microservices)*
   - [mtglm-service-auth](https://github.com/Gnome-Lackey/mtglm-service-auth)
   - [mtglm-service-match](https://github.com/Gnome-Lackey/mtglm-service-match)
   - [mtglm-service-player](https://github.com/Gnome-Lackey/mtglm-service-player)
