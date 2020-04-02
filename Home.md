@@ -2,9 +2,9 @@
 
 [Magic the Gathering: League Manager](#intro)
 
-[Application Architecture](#app-arch)
+&nbsp;&nbsp;&nbsp;&nbsp;[Application Architecture](#app-arch)
 
-[Helping Out](#helping-out)
+&nbsp;&nbsp;&nbsp;&nbsp;[Helping Out](#helping-out)
 
 [Web Architecture](https://github.com/Gnome-Lackey/mtglm-docs/wiki/Web-Architecture)
 
