@@ -1,22 +1,6 @@
-# Table of Contents
-
-[Magic the Gathering: League Manager](#intro)
-
-&nbsp;&nbsp;&nbsp;&nbsp;[Application Architecture](#app-arch)
-
-&nbsp;&nbsp;&nbsp;&nbsp;[Helping Out](#helping-out)
-
-[Web Architecture](https://github.com/Gnome-Lackey/mtglm-docs/wiki/Web-Architecture)
-
-&nbsp;&nbsp;&nbsp;&nbsp;[Dependency List](https://github.com/Gnome-Lackey/mtglm-docs/wiki/Web-Architecture#dependencies)
-
-&nbsp;&nbsp;&nbsp;&nbsp;[Folder Structure](https://github.com/Gnome-Lackey/mtglm-docs/wiki/Web-Architecture#folder-structure)
-
-&nbsp;&nbsp;&nbsp;&nbsp;[Commands](https://github.com/Gnome-Lackey/mtglm-docs/wiki/Web-Architecture#commands)
-
-<a name="intro"/>
-
 # Magic the Gathering: League Manager
+
+***
 
 Welcome! So you're looking for a "free" magic the gathering league manager, huh? Well you've come to the right place. Don't worry about the quotes around free, you don't have to pay anything to get all the parts to this app. Everything is open source. However, depending upon how many players you have accessing the league manager, on a daily basis, will determine the bill you get from AWS. Don't worry I'll go through how to build everything. It's really easy. Just some light reading and a few lines in the terminal and your there. 
 
@@ -25,8 +9,6 @@ However I know the terminal will scare people, but this app is free, so it shoul
 
 
 ...You stayed! Yay! Let's get started.
-
-<a name="app-arch"/>
 
 ## Application Architecture
 
@@ -44,8 +26,6 @@ The application is split up in to four different parts: the infrastructure proje
   - [mtglm-service-scryfall](https://github.com/Gnome-Lackey/mtglm-service-scryfall)
 - *Service SDK*
   - [mtglm-service-sdk](https://github.com/Gnome-Lackey/mtglm-service-sdk)
-
-<a name="helping-out"/>
 
 ## Helping out:
 
