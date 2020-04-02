@@ -1,5 +1,7 @@
 # Table of Contents
 
+[Magic the Gathering: League Manager](#intro)
+
 [Application Architecture](#app-arch)
 
 [Helping Out](#helping-out)
@@ -11,6 +13,8 @@
 &nbsp;&nbsp;&nbsp;&nbsp;[Folder Structure](https://github.com/Gnome-Lackey/mtglm-docs/wiki/Web-Architecture#folder-structure)
 
 &nbsp;&nbsp;&nbsp;&nbsp;[Commands](https://github.com/Gnome-Lackey/mtglm-docs/wiki/Web-Architecture#commands)
+
+<a name="intro"/>
 
 Welcome! So you're looking for a "free" magic the gathering league manager, huh? Well you've come to the right place. Don't worry about the quotes around free, you don't have to pay anything to get all the parts to this app. Everything is open source. However, depending upon how many players you have accessing the league manager, on a daily basis, will determine the bill you get from AWS. Don't worry I'll go through how to build everything. It's really easy. Just some light reading and a few lines in the terminal and your there. 
 
