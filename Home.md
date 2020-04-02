@@ -4,7 +4,7 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;[Application Architecture](https://github.com/Gnome-Lackey/mtglm-docs/wiki/Getting-Started#application-architecture)
 
-&nbsp;&nbsp;&nbsp;&nbsp;[How to Clone the Repos](https://github.com/Gnome-Lackey/mtglm-docs/wiki/Getting-Started#cloning-the-repos)
+&nbsp;&nbsp;&nbsp;&nbsp;[Helping Out](https://github.com/Gnome-Lackey/mtglm-docs/wiki/Getting-Started#helping-out)
 
 [Web Architecture](https://github.com/Gnome-Lackey/mtglm-docs/wiki/Web-Architecture)
 
