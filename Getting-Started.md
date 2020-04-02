@@ -19,6 +19,7 @@ The application is split up in to four different parts: the infrastructure proje
   - [mtglm-service-match](https://github.com/Gnome-Lackey/mtglm-service-match)
   - [mtglm-service-player](https://github.com/Gnome-Lackey/mtglm-service-player)
   - [mtglm-service-season](https://github.com/Gnome-Lackey/mtglm-service-season)
+  - [mtglm-service-scryfall](https://github.com/Gnome-Lackey/mtglm-service-scryfall)
 - *Service SDK*
   - [mtglm-service-sdk](https://github.com/Gnome-Lackey/mtglm-service-sdk)
 
