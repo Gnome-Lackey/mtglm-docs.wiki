@@ -22,20 +22,20 @@ The application is split up in to four different parts: the infrastructure proje
 - *Service SDK*
   - [mtglm-service-sdk](https://github.com/Gnome-Lackey/mtglm-service-sdk)
 
-## Cloning the Repos
+## Helping out:
 
-To clone the repos to your computer go to each of the above links, and do the following:
+If you get the itch to help, or you feel like you have an idea to improve the site, great! However, I'm going to have to ask you to fork the repo. That way you can have your own copy, and when you feel your changes are ready you can merge it back in to the original. This is to avoid having a million branches on a single repo, and if for some reason the community doesn't agree to merge your PR in, you can at least enjoy it yourself.
 
-1) Click on the big green button:
+To get forking, do the following:
 
-![clone button](https://i.imgur.com/evDUdUR.png)
+1) Click the fork button that looks like the image below:
 
-2) Click the `copy link` button denoted by the clipboard. This is for SSH, if you don't want to use SSH click on the link above it that says `Use HTTPS` and then click the new `copy link` button.
+![Fork button](https://drive.google.com/file/d/1lKi1lA28YMi7CVr8GLvLpMT0wuQwJXwC/view?usp=sharing)
 
-![clone modal](https://i.imgur.com/dAnJDvu.png)
+2) After clicking the button a modal should appear asking you where you would like to fork the project too. Click on the account you would like it to be copied too.
 
-3) Then in a terminal of your choosing, navigate to a folder you want the code to be copied to, and run `git clone [link copied]`.
+![clone modal](https://drive.google.com/file/d/19UoAANjMfSzVh4M7U99aNJvBkdsK4pMZ/view?usp=sharing)
 
-4) Enjoy!
+4) Then once it's done, open a terminal of your choosing, navigate to a folder you want the code to be copied to, and run `git clone [ssh/https link to your repo]`.
 
-> NOTE: Since you'll be cloning all the repos, feel free to make as many changes as you'd like. It's yours once you've cloned it!
+5) Enjoy, and happy programming!
