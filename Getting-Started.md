@@ -24,15 +24,15 @@ The application is split up in to four different parts: the infrastructure proje
 
 ## Helping out:
 
-If you get the itch to help, or you feel like you have an idea to improve the site, great! However, I'm going to have to ask you to fork the repo. That way you can have your own copy, and when you feel your changes are ready you can merge it back in to the original. This is to avoid having a million branches on a single repo, and if for some reason the community doesn't agree to merge your PR in, you can at least enjoy it yourself.
+If you get the itch to help, or you feel like you have an idea to improve the site, great! However, I'm going to have to ask you to fork the repo. That way you can have your own copy, and when you feel your changes are ready you can merge it back in to the original. This is to avoid having a million branches on a single repo, and for you to have a copy of those changes even if they don't make it in to the original.
 
 To get forking, do the following:
 
-1) Click the fork button that looks like the image below:
+1) Click the fork button, in the top right corner of the repo's GitHub page, that looks like the image below:
 
 [[https://github.com/Gnome-Lackey/mtglm-docs/blob/master/fork.png|alt=fork-btn]]
 
-2) After clicking the button a modal should appear asking you where you would like to fork the project too. Click on the account you would like it to be copied too.
+2) After clicking the button, a modal should appear asking you where you would like to fork the project too. Click on the desired account you want it copied under.
 
 [[https://github.com/Gnome-Lackey/mtglm-docs/blob/master/fork-modal.png|alt=fork-modal]]
 
@@ -44,8 +44,8 @@ To get forking, do the following:
 
 [[https://github.com/Gnome-Lackey/mtglm-docs/blob/master/clone-modal.png|alt=clone-modal]]
 
-> NOTE: You can also clone the repo via https. Just click the _Use HTTPS_ button in the top right corner of the dropdown to switch.
+> NOTE: You can also clone the repo via https. Just click the _Use HTTPS_ button in the top right corner of the dropdown to update the link.
 
-6) After you copy the link, open up a terminal of your choosing, navigate to a folder you want the code to be copied to, and run `git clone [copied ssh/https link]`.
+6) After you've copy the link, open up a terminal of your choosing, navigate to the folder you want the code to be copied to, and run `git clone -u [copied ssh/https link]`.
 
 5) That's it! Happy programming!
