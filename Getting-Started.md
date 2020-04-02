@@ -30,11 +30,11 @@ To get forking, do the following:
 
 1) Click the fork button that looks like the image below:
 
-![Fork button](https://drive.google.com/file/d/1lKi1lA28YMi7CVr8GLvLpMT0wuQwJXwC/view?usp=sharing)
+[[https://github.com/Gnome-Lackey/mtglm-docs/blob/master/fork.png|alt=fork-btn]]
 
 2) After clicking the button a modal should appear asking you where you would like to fork the project too. Click on the account you would like it to be copied too.
 
-![clone modal](https://drive.google.com/file/d/19UoAANjMfSzVh4M7U99aNJvBkdsK4pMZ/view?usp=sharing)
+[[https://github.com/Gnome-Lackey/mtglm-docs/blob/master/fork-modal.png|alt=fork-modal]]
 
 4) Then once it's done, open a terminal of your choosing, navigate to a folder you want the code to be copied to, and run `git clone [ssh/https link to your repo]`.
 
