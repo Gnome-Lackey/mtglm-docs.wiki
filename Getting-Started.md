@@ -36,6 +36,16 @@ To get forking, do the following:
 
 [[https://github.com/Gnome-Lackey/mtglm-docs/blob/master/fork-modal.png|alt=fork-modal]]
 
-4) Then once it's done, open a terminal of your choosing, navigate to a folder you want the code to be copied to, and run `git clone [ssh/https link to your repo]`.
+4) Then once it's done, navigate to your new forked repo and click on the large green clone button.
 
-5) Enjoy, and happy programming!
+[[https://github.com/Gnome-Lackey/mtglm-docs/blob/master/clone.png|alt=clone-btn]]
+
+5) A dropdown should open up with a link to clone the repo via ssh. Click the clipboard button to copy the link.
+
+[[https://github.com/Gnome-Lackey/mtglm-docs/blob/master/clone-modal.png|alt=clone-modal]]
+
+> NOTE: You can also clone the repo via https. Just click the _Use HTTPS_ button in the top right corner of the dropdown to switch.
+
+6) After you copy the link, open up a terminal of your choosing, navigate to a folder you want the code to be copied to, and run `git clone [copied ssh/https link]`.
+
+5) That's it! Happy programming!
