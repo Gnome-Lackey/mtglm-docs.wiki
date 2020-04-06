@@ -41,7 +41,7 @@ yarn get-started
 
 If you get the itch to help, or you feel like you have an idea to improve the site, great! However, I'm going to have to ask you to fork the repo. That way you can have your own copy, and when you feel your changes are ready, you can merge it back in to the original. This is to avoid having a million branches on a single repo, and for you to have a copy of those changes even if they don't make it back in.
 
-> NOTE: You can use the links above under the [architecture](#app-arch) section to navigate to all the repositories you will need to fork.
+> NOTE: You can use the links above, under the [architecture](#app-arch) section, to navigate to all the repositories you will need to fork.
 
 To get forking, do the following:
 
