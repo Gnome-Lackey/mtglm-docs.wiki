@@ -23,7 +23,7 @@ The application is split up in to four different parts: the infrastructure proje
 - *Service SDK*
   - [mtglm-service-sdk](https://github.com/Gnome-Lackey/mtglm-service-sdk)
 
-<a href="helping out"/>
+<a name="helping-out"/>
 
 ## Helping out:
 
