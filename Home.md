@@ -27,7 +27,7 @@ The application is split up in to four different parts: the infrastructure proje
 
 ## Getting Started:
 
-If you just want to get up and running, and not worry about all the code then there is a script in this repository that you can run that will build out your AWS infrastructure and resources. When the script finishes you should be able to navigate to your website and just start using it. To run the script just run the following in a terminal of your choosing:
+If you just want to get up and running, and not worry about all the code, don't fret. I included a script in this repository that you can run that will build out your AWS infrastructure and resources. When the script finishes you should be able to navigate to your website and start using it. To run the script just run the following command in a terminal of your choosing:
 
 ```
 yarn get-started
