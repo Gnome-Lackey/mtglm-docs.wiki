@@ -23,11 +23,21 @@ The application is split up in to four different parts: the infrastructure proje
 - *Service SDK*
   - [mtglm-service-sdk](https://github.com/Gnome-Lackey/mtglm-service-sdk)
 
+<a name="getting-started"/>
+
+## Getting Started:
+
+If you just want to get up and running, and not worry about all the code then there is a script in this repository that you can run that will build out your AWS infrastructure and resources. When the script finishes you should be able to navigate to your website and just start using it. To run the script just run the following in a terminal of your choosing:
+
+```
+yarn get-started
+```
+
 <a name="helping-out"/>
 
 ## Helping out:
 
-If you get the itch to help, or you feel like you have an idea to improve the site, great! However, I'm going to have to ask you to fork the repo. That way you can have your own copy, and when you feel your changes are ready you can merge it back in to the original. This is to avoid having a million branches on a single repo, and for you to have a copy of those changes even if they don't make it in to the original.
+If you get the itch to help, or you feel like you have an idea to improve the site, great! However, I'm going to have to ask you to fork the repo. That way you can have your own copy, and when you feel your changes are ready, you can merge it back in to the original. This is to avoid having a million branches on a single repo, and for you to have a copy of those changes even if they don't make it back in.
 
 To get forking, do the following:
 
@@ -49,6 +59,10 @@ To get forking, do the following:
 
 > NOTE: You can also clone the repo via https. Just click the _Use HTTPS_ button in the top right corner of the dropdown to update the link.
 
-6) After you've copy the link, open up a terminal of your choosing, navigate to the folder you want the code to be copied to, and run `git clone -u [copied ssh/https link]`.
+6) After you've copy the link, open up a terminal of your choosing, and run the following command:
 
-5) That's it! Happy programming!
+```
+yarn get-helping
+```
+
+5) Once the script finishes your AWS `dev` environment will be built out, and you'll have all your repositories cloned locally. Feel free to start navigating through the code! Happy programming!
