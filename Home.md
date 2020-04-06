@@ -6,6 +6,8 @@ However I know the terminal will scare people, but this app is free, so it shoul
 
 ...You stayed! Yay! Let's get started.
 
+<a name="app-arch"/>
+
 ## Application Architecture
 
 The application is split up in to four different parts: the infrastructure project, the web/FE, the API/BE (which is a collection of micro services), and the service SDK. These four domains work together so they'll need to be built, and deployed together. Don't worry, I've got some code to do most of the heavy lifting for you. You can find all the repositories with the appropriate code below.
@@ -39,6 +41,8 @@ yarn get-started
 
 If you get the itch to help, or you feel like you have an idea to improve the site, great! However, I'm going to have to ask you to fork the repo. That way you can have your own copy, and when you feel your changes are ready, you can merge it back in to the original. This is to avoid having a million branches on a single repo, and for you to have a copy of those changes even if they don't make it back in.
 
+> NOTE: You can use the links above under the [architecture](#app-arch) section to navigate to all the repositories you will need to fork.
+
 To get forking, do the following:
 
 1) Click the fork button, in the top right corner of the repo's GitHub page, that looks like the image below:
@@ -49,20 +53,10 @@ To get forking, do the following:
 
 [[https://github.com/Gnome-Lackey/mtglm-docs/blob/master/images/fork-modal.png|alt=fork-modal]]
 
-4) Then once it's done, navigate to your new forked repo and click on the large green clone button.
-
-[[https://github.com/Gnome-Lackey/mtglm-docs/blob/master/images/clone.png|alt=clone-btn]]
-
-5) A dropdown should open up with a link to clone the repo via ssh. Click the clipboard button to copy the link.
-
-[[https://github.com/Gnome-Lackey/mtglm-docs/blob/master/images/clone-modal.png|alt=clone-modal]]
-
-> NOTE: You can also clone the repo via https. Just click the _Use HTTPS_ button in the top right corner of the dropdown to update the link.
-
-6) After you've copy the link, open up a terminal of your choosing, and run the following command:
+3) Once you've cloned all the repositories, open up a terminal of your choosing, and run the following command:
 
 ```
 yarn get-helping
 ```
 
-5) Once the script finishes your AWS `dev` environment will be built out, and you'll have all your repositories cloned locally. Feel free to start navigating through the code! Happy programming!
+4) Once the script finishes your AWS `dev` environment will be built out, and you'll have all your repositories cloned locally. Feel free to start navigating through the code! Happy programming!
