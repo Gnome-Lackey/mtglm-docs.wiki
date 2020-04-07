@@ -25,6 +25,8 @@ The application is split up in to four different parts: the infrastructure proje
 - *Service SDK*
   - [mtglm-service-sdk](https://github.com/Gnome-Lackey/mtglm-service-sdk)
 
+> NOTE: To see a list of all the repositories navigate to the [group's page](https://github.com/Gnome-Lackey)
+
 <a name="getting-started"/>
 
 ## Getting Started:
