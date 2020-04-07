@@ -45,11 +45,27 @@ server/
 src/
   assets/
   components/
+    Common/
+      [component_name]/
+        index.ts
+        styles.scss
+    Form/
+      [component_name]/
+        index.ts
+        styles.scss
+    Hooks/
+    Navigation/
+    Views/
+      [page_name]/
+        Container.ts
+        View.ts
+        styles.scss
+    Routes.ts
   constants/
   mappers/
   models/
   redux/
-    [domain]
+    [domain_name]/
       actions.ts
       creator.ts
       reducer.ts
