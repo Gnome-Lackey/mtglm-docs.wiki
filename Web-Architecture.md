@@ -49,6 +49,10 @@ src/
   mappers/
   models/
   redux/
+    [domain]
+      actions.ts
+      creator.ts
+      reducer.ts
   services/
   setup/
   styles/
