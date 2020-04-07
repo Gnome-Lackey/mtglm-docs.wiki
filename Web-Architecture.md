@@ -43,7 +43,6 @@ server/
     [paths/to/mocked/services]
   index.js
 src/
-  assets/
   components/
     Common/
       [component_name]/
@@ -85,9 +84,9 @@ serverless.yml
 buildspec.yml
 ```
 
-## Breakdown
+## Component Structure
 
-I won't go in to how each piece of the application runs. If you need information on that you can read about it on the react, redux, and other dependency pages. However, I will go in to how the structure of the application is set up.
+I won't go in to how each piece of the application runs. If you need information on that you can read about it on the react, redux, and other dependency pages. However, I would like to take a moment a discuss how the component folder structure is broken down.
 
 ### Components
 The `Components` folder is where all the React components are stored. It is further split up in to five subfolders: Common, Forms, Hooks, Navigation, and Views. All of these files and folders make up the UX of the application meaning how it looks and how it interacts with users.
@@ -114,6 +113,24 @@ SeasonSwitcher/
 Container.ts
 styles.scss
 View.ts
+```
+
+## State Management
+
+As I said above I won't go in to how all these things work together, I'll leave that to the pros, but I would like to inform you on how this application's state management is broken up.
+
+### Redux
+The redux folder is broken up in to different domains. Each domain contains the _actions_, _Creator_, and _Reducer needed to manage the global application state.
+
+### Services
+The service folder contains all the services needed to communicate with our microservice API.
+
+### Mappers
+The mappers folder contains modules that will map our service responses to view models.
+
+The three of these folders work together to setup and maintain the state in our application. The flow of state management is as such:
+```
+a component will trigger an action creator -> if the action created is a request for data, it will use a service to asynchronously call the api -> the response will then be passed through a mapper, and then emitted in an action's payload -> the reducer will then pick it up, and save it in to the global state
 ```
 
 ## Commands
