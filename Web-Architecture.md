@@ -120,7 +120,7 @@ View.ts
 As I said above I won't go in to how all these things work together, I'll leave that to the pros, but I would like to inform you on how this application's state management is broken up.
 
 ### Redux
-The redux folder is broken up in to different domains. Each domain contains the _actions_, _Creator_, and _Reducer needed to manage the global application state.
+The redux folder is broken up in to different domains. Each domain contains the _actions_, _creator_, and _reducer_ needed to manage the global application state.
 
 ### Services
 The service folder contains all the services needed to communicate with our microservice API.
