@@ -72,6 +72,9 @@ src/
   services/
   setup/
   styles/
+    _global.scss
+    _mixins.scss
+    _variables.scss
   utils/
   index.tsx
   serviceWorker.ts
