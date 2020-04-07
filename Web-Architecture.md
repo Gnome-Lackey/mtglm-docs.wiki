@@ -128,6 +128,8 @@ The service folder contains all the services needed to communicate with our micr
 ### Mappers
 The mappers folder contains modules that will map our service responses to view models.
 
+### State Flow
+
 The three of these folders work together to setup and maintain the state in our application. The flow of state management is as such:
 ```
 a component will trigger an action creator -> if the action created is a request for data, it will use a service to asynchronously call the api -> the response will then be passed through a mapper, and then emitted in an action's payload -> the reducer will then pick it up, and save it in to the global state
