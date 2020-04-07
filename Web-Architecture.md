@@ -1,6 +1,6 @@
 #### Dependencies
 
-The main components for the web are: [TypeScript](https://www.typescriptlang.org/docs/handbook/typescript-in-5-minutes.html), [react v16](https://reactjs.org/), [react router v4](https://reacttraining.com/react-router/web), and [redux](https://redux.js.org/introduction/getting-started). If you don't know what any of these are check out the linked docs, they're great.
+The main dependencies for the web are: [TypeScript](https://www.typescriptlang.org/docs/handbook/typescript-in-5-minutes.html), [react v16](https://reactjs.org/), [react router v4](https://reacttraining.com/react-router/web), and [redux](https://redux.js.org/introduction/getting-started). If you don't know what any of these are check out the linked docs, they're great.
 
 Additionally, we use nifty tools like [moment.js](https://momentjs.com/docs/) for dates, [query-string](https://github.com/sindresorhus/query-string#readme) for handling query strings in service requests, and [classnames](https://github.com/JedWatson/classnames) for conditionally building out classes for HTML elements.
 
