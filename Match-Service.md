@@ -81,12 +81,12 @@
 
 *Query Parameters*
 
-| Parameter   | Data type          | 
-| ----------- | ------------------ |
-| winners     | string OR string[] |
-| losers      | string OR string[] |
-| season      | string OR string[] |
-| seasonPoint | boolean            |
+| Parameter   | Data type          | Examples                                                                                                                              |
+| ----------- | ------------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| winners     | string OR string[] | ?winners=12345678-1234-1234-1234-123456789011 <br> ?winners\|=12345678-1234-1234-1234-123456789011,?12345678-1234-1234-1234-123456789011 |
+| losers      | string OR string[] | ?losers=12345678-1234-1234-1234-123456789011 <br> ?losers\|=12345678-1234-1234-1234-123456789011,?12345678-1234-1234-1234-123456789011   |
+| season      | string             | ?season=12345678-1234-1234-1234-123456789011                                                                                          |
+| seasonPoint | boolean            | ?seasonPoint=true                                                                                                                     |
 
 *Request Headers*
 ```
