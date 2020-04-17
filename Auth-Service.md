@@ -1,5 +1,14 @@
 # Contracts
 
+* [POST Login](#login)
+* [POST Signup](#signup)
+* [POST Confirm Account](#confirm)
+* [POST Logout](#logout)
+* [POST Resend Confirmation Code](#resend)
+* [POST Validate](#validate)
+
+<a name="login"/>
+
 ## [POST] /auth/login
 #### Authenticate a user with our services
 
@@ -37,6 +46,8 @@ x-access-token: string;
 }
 ```
 
+<a name="signup"/>
+
 ## [POST] /auth/signup
 #### Create a new user account
 
@@ -69,6 +80,7 @@ x-access-token: string;
   }
 }
 ```
+<a name="confirm"/>
 
 ## [POST] /auth/confirm
 #### Confirm a new user account
@@ -90,6 +102,7 @@ x-access-token: string;
   }
 }
 ```
+<a name="logout"/>
 
 ## [POST] /auth/logout
 #### Invalidate a user's session with our services
@@ -110,6 +123,7 @@ x-access-token: string;
   }
 }
 ```
+<a name="resend"/>
 
 ## [POST] /auth/resend_code
 #### Request a new account confirmation code
@@ -130,6 +144,7 @@ x-access-token: string;
   }
 }
 ```
+<a name="validate"/>
 
 ## [POST] /auth/validate
 #### Validate a user's session with our services.
