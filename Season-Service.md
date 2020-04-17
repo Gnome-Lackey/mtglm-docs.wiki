@@ -1,5 +1,13 @@
 # Contracts
 
+[POST Season](#post)<br>
+[PUT Season](#put)<br>
+[GET All Seasons](#query)<br>
+[GET Season](#get)<br>
+[DELETE Season](#delete)<br>
+
+<a name="post"/>
+
 ## [POST] /seasons
 #### Create a new season
 
@@ -33,6 +41,7 @@
   }
 }
 ```
+<a name="put"/>
 
 ## [PUT] /seasons/{season_id}
 #### Update a existing season
@@ -67,6 +76,7 @@
   }
 }
 ```
+<a name="query"/>
 
 ## [GET] /seasons
 #### Get all seasons, or query all seasons
@@ -101,6 +111,7 @@ For more information on how to use queries with this endpoint, see our [service 
   ]
 }
 ```
+<a name="get"/>
 
 ## [GET] /seasons/{season id}
 #### Get an existing season
@@ -124,6 +135,7 @@ For more information on how to use queries with this endpoint, see our [service 
   }
 }
 ```
+<a name="delete"/>
 
 ## [DELETE] /seasons/{season id}
 #### Remove an existing season
