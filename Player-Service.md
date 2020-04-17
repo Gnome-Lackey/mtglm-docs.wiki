@@ -27,10 +27,10 @@
 {
   status: number;
   data: {
-    colors: string[];
+    colors?: string[];
     displayName?: string;
     email: string;
-    epithet: string;
+    epithet?: string;
     id: string;
     userName: string;
   }
@@ -63,10 +63,10 @@
 {
   status: number;
   data: {
-    colors: string[];
+    colors?: string[];
     displayName?: string;
     email: string;
-    epithet: string;
+    epithet?: string;
     id: string;
     userName: string;
   }
@@ -99,10 +99,10 @@ For more information on how to use queries with this endpoint, see our [service 
   status: number;
   data: [
     {
-      colors: string[];
+      colors?: string[];
       displayName?: string;
       email: string;
-      epithet: string;
+      epithet?: string;
       id: string;
       userName: string;
     },
@@ -126,10 +126,10 @@ For more information on how to use queries with this endpoint, see our [service 
 {
   status: number;
   data: {
-    colors: string[];
+    colors?: string[];
     displayName?: string;
     email: string;
-    epithet: string;
+    epithet?: string;
     id: string;
     userName: string;
   }
