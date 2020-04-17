@@ -1,4 +1,4 @@
-## [Login] /auth/login
+## [POST] /auth/login
 #### Authenticate a user with our services
 
 *Request*
@@ -25,12 +25,79 @@ x-access-token: string;
       id: string;
       userName: string;
       email: string;
-      firstName: string;
-      lastName: string;
+      firstName?: string;
+      lastName?: string;
       displayName: string;
       accountType: USER | ADMIN;
       isFirstTimeLogin: boolean;     
     }
+  }
+}
+```
+
+## [POST] /auth/signup
+#### Create a new user account
+
+*Request Body*
+```
+{
+  email: string;
+  firstName?: string;
+  lastName?: string;
+  password: string;
+  userName: string;
+}
+```
+
+*Response Body*
+```
+{
+  status: number;
+  data: {
+    user: {
+      accountType: string;
+      displayName: string;
+      email: string;
+      firstName?: string;
+      id: string;
+      isFirstTimeLogin?: boolean;
+      lastName?: string;
+      userName: string;   
+    }
+  }
+}
+```
+
+## [POST] /auth/confirm
+#### Confirm a new user account
+
+*Request Body*
+```
+{
+  userName: string;
+  verificationCode: string;
+}
+```
+
+*Response Body*
+```
+{
+  code: number;
+  data: {
+    message: string;
+  }
+}
+```
+
+## [POST] /auth/logout
+#### Invalidate a user's session with our services
+
+*Response Body*
+```
+{
+  code: number;
+  data: {
+    message: string;
   }
 }
 ```
