@@ -9,7 +9,7 @@ For more information on how to use queries with this endpoint, see our [service 
 
 | Parameter | Data type          | Examples                                           |
 | --------- | ------------------ | -------------------------------------------------- |
-| colors    | string OR string[] | ?colors=u <br> ?[]colors=u,b,r                     |
+| colors    | string OR string[] | ?colors=u <br> ?colors=[]u,b,r                     |
 | format    | string             | ?format=modern                                     |
 | subtype   | string             | ?subtype=legendary                                 |
 | language  | string             | ?language=en                                       |
@@ -99,7 +99,7 @@ For more information on how to use queries with this endpoint, see our [service 
 
 | Parameter | Data type          | Examples                                           |
 | --------- | ------------------ | -------------------------------------------------- |
-| colors    | string OR string[] | ?colors=u <br> ?[]colors=u,b,r                     |
+| colors    | string OR string[] | ?colors=u <br> ?colors=[]u,b,r                     |
 | format    | string             | ?format=modern                                     |
 | subtype   | string             | ?subtype=legendary                                 |
 | language  | string             | ?language=en                                       |
