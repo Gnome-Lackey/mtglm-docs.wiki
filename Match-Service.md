@@ -101,6 +101,35 @@ For more information on how to use queries with this endpoint, see our [service 
 ```
 {
   status: number;
+  data: [
+    {
+      id: string;
+      isSeasonPoint: boolean;
+      games: number;
+      wins: number;
+      losers: string[];
+      season: string;
+      winners: string[];
+    },
+    ...
+  ]
+}
+```
+
+## [GET] /matches/{match id}
+#### Get an existing match
+
+*Request Headers*
+```
+{
+  Authorization: Bearer Identity Token;
+}
+```
+
+*Response Body*
+```
+{
+  status: number;
   data: {
     id: string;
     isSeasonPoint: boolean;
@@ -109,6 +138,26 @@ For more information on how to use queries with this endpoint, see our [service 
     losers: string[];
     season: string;
     winners: string[];
+  }
+}
+```
+
+## [DELETE] /matches/{match id}
+#### Remove an existing match
+
+*Request Headers*
+```
+{
+  Authorization: Bearer Identity Token;
+}
+```
+
+*Response Body*
+```
+{
+  status: number;
+  data: {
+    message: string;
   }
 }
 ```
