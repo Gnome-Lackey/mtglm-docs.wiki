@@ -92,12 +92,68 @@ x-access-token: string;
 ## [POST] /auth/logout
 #### Invalidate a user's session with our services
 
+*Request Headers*
+```
+{
+  Authorization: Bearer Access Token;
+}
+```
+
 *Response Body*
 ```
 {
   code: number;
   data: {
     message: string;
+  }
+}
+```
+
+## [POST] /auth/resend_code
+#### Request a new account confirmation code
+
+*Request Body*
+```
+{
+  userName: string;
+}
+```
+
+*Response Body*
+```
+{
+  code: number;
+  data: {
+    message: string;
+  }
+}
+```
+
+## [POST] /auth/validate
+#### Validate a user's session with our services.
+
+*Request Headers*
+```
+{
+  Authorization: Bearer Access Token;
+}
+```
+
+*Response Body*
+```
+{
+  status: number;
+  data: {
+    user: {
+      id: string;
+      userName: string;
+      email: string;
+      firstName?: string;
+      lastName?: string;
+      displayName: string;
+      accountType: USER | ADMIN;
+      isFirstTimeLogin: boolean;     
+    }
   }
 }
 ```
