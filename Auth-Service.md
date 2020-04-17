@@ -3,7 +3,7 @@
 ## [POST] /auth/login
 #### Authenticate a user with our services
 
-*Request*
+*Request Body*
 ```
 {
   userName: string;
