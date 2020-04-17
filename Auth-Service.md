@@ -1,11 +1,11 @@
 # Contracts
 
-* [POST Login](#login)
-* [POST Signup](#signup)
-* [POST Confirm Account](#confirm)
-* [POST Logout](#logout)
-* [POST Resend Confirmation Code](#resend)
-* [POST Validate](#validate)
+[POST Login](#login)<br>
+[POST Signup](#signup)<br>
+[POST Confirm Account](#confirm)<br>
+[POST Logout](#logout)<br>
+[POST Resend Confirmation Code](#resend)<br>
+[POST Validate](#validate)<br>
 
 <a name="login"/>
 
