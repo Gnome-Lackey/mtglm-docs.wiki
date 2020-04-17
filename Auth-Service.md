@@ -1,3 +1,5 @@
+# Contracts
+
 ## [POST] /auth/login
 #### Authenticate a user with our services
 
