@@ -1,5 +1,12 @@
 # Contracts
 
+[GET All Cards](#query)<br>
+[GET Card](#card)<br>
+[GET Random Card](#random)<br>
+[GET Set](#set)
+
+<a name="query"/>
+
 ## [GET] /cards
 #### Get cards from scryfall API
 
@@ -53,6 +60,8 @@ For more information on how to use queries with this endpoint, see our [service 
 }
 ```
 
+<a name="card"/>
+
 ## [GET] /cards/{card id}
 #### Get an existing card from scryfall API
 
@@ -89,6 +98,7 @@ For more information on how to use queries with this endpoint, see our [service 
   }
 }
 ```
+<a name="random"/>
 
 ## [GET] /cards/random
 #### Get random existing card from scryfall API
@@ -139,6 +149,7 @@ For more information on how to use queries with this endpoint, see our [service 
   }
 }
 ```
+<a name="set"/>
 
 ## [GET] /sets/{set code}
 #### Get an existing set from scryfall API
