@@ -81,6 +81,8 @@
 
 *Query Parameters*
 
+For more information on how to use queries with this endpoint, see our [service query FAQ page](https://github.com/Gnome-Lackey/mtglm-docs/wiki/Service-Query-FAQ) in the wiki.
+
 | Parameter   | Data type          | Examples                                                                                                                              |
 | ----------- | ------------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
 | winners     | string OR string[] | ?winners=12345678-1234-1234-1234-123456789011 <br> ?winners\|=12345678-1234-1234-1234-123456789011,?12345678-1234-1234-1234-123456789011 |
