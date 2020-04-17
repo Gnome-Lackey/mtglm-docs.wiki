@@ -7,14 +7,14 @@
 
 For more information on how to use queries with this endpoint, see our [service query FAQ page](https://github.com/Gnome-Lackey/mtglm-docs/wiki/Service-Query-FAQ) in the wiki.
 
-| Parameter | Data type          | Examples                                         |
-| --------- | ------------------ | ------------------------------------------------ |
-| colors    | string OR string[] | ?colors=u <br> ?colors=u,b,r                     |
-| format    | string             | ?format=modern                                   |
-| subtype   | string             | ?subtype=legendary                               |
-| language  | string             | ?language=en                                     |
-| border    | string             | ?border=black                                    |
-| type      | string OR string[] | ?type=creature <br> ?type=creature,zombie,donkey |
+| Parameter | Data type          | Examples                                           |
+| --------- | ------------------ | -------------------------------------------------- |
+| colors    | string OR string[] | ?colors=u <br> ?[]colors=u,b,r                     |
+| format    | string             | ?format=modern                                     |
+| subtype   | string             | ?subtype=legendary                                 |
+| language  | string             | ?language=en                                       |
+| border    | string             | ?border=black                                      |
+| type      | string OR string[] | ?type=creature <br> ?type=[]creature,zombie,donkey |
 
 *Request Headers*
 ```
@@ -97,14 +97,14 @@ For more information on how to use queries with this endpoint, see our [service 
 
 For more information on how to use queries with this endpoint, see our [service query FAQ page](https://github.com/Gnome-Lackey/mtglm-docs/wiki/Service-Query-FAQ) in the wiki.
 
-| Parameter | Data type          | Examples                                         |
-| --------- | ------------------ | ------------------------------------------------ |
-| colors    | string OR string[] | ?colors=u <br> ?colors=u,b,r                     |
-| format    | string             | ?format=modern                                   |
-| subtype   | string             | ?subtype=legendary                               |
-| language  | string             | ?language=en                                     |
-| border    | string             | ?border=black                                    |
-| type      | string OR string[] | ?type=creature <br> ?type=creature,zombie,donkey |
+| Parameter | Data type          | Examples                                           |
+| --------- | ------------------ | -------------------------------------------------- |
+| colors    | string OR string[] | ?colors=u <br> ?[]colors=u,b,r                     |
+| format    | string             | ?format=modern                                     |
+| subtype   | string             | ?subtype=legendary                                 |
+| language  | string             | ?language=en                                       |
+| border    | string             | ?border=black                                      |
+| type      | string OR string[] | ?type=creature <br> ?type=[]creature,zombie,donkey |
 
 *Request Headers*
 ```
