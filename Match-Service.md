@@ -1,5 +1,13 @@
 # Contracts
 
+[POST Match](#post)<br>
+[PUT Match](#put)<br>
+[QUERY Matches](#query)<br>
+[GET Match](#get)<br>
+[DELETE Match](#delete)<br>
+
+<a name="post"/>
+
 ## [POST] /matches
 #### Create a new match
 
@@ -38,6 +46,8 @@
 }
 ```
 
+<a name="put"/>
+
 ## [PUT] /matches/{match_id}
 #### Update a existing match
 
@@ -75,6 +85,8 @@
   }
 }
 ```
+
+<a name="query"/>
 
 ## [GET] /matches
 #### Get all matches, or query all matches
@@ -115,6 +127,7 @@ For more information on how to use queries with this endpoint, see our [service 
   ]
 }
 ```
+<a name="get"/>
 
 ## [GET] /matches/{match id}
 #### Get an existing match
@@ -141,6 +154,7 @@ For more information on how to use queries with this endpoint, see our [service 
   }
 }
 ```
+<a name="delete"/>
 
 ## [DELETE] /matches/{match id}
 #### Remove an existing match
