@@ -3,7 +3,7 @@
 ## [POST] /matches
 #### Create a new match
 
-*Request*
+*Request Body*
 ```
 {
   games: number;
@@ -12,6 +12,13 @@
   season: string;
   winners: string[];
   wins: number;
+}
+```
+
+*Request Headers*
+```
+{
+  Authorization: Bearer Identity Token;
 }
 ```
 
