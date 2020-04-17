@@ -1,5 +1,15 @@
 # Contracts
 
+[POST Player](#post)<br>
+[PUT Player](#put)<br>
+[GET All Players](#query)<br>
+[GET Player](#get)<br>
+[DELETE Player](#delete)<br>
+[GET All Player Roles](#get_roles)<br>
+[PUT Player Role](#update_roles)<br>
+
+<a name="post"/>
+
 ## [POST] /players
 #### Create a new player
 
@@ -36,6 +46,7 @@
   }
 }
 ```
+<a name="put"/>
 
 ## [PUT] /players/{player_id}
 #### Update a existing player
@@ -72,6 +83,8 @@
   }
 }
 ```
+
+<a name="query"/>
 
 ## [GET] /players
 #### Get all players, or query all players
@@ -110,6 +123,7 @@ For more information on how to use queries with this endpoint, see our [service 
   ]
 }
 ```
+<a name="get"/>
 
 ## [GET] /players/{player id}
 #### Get an existing player
@@ -135,6 +149,7 @@ For more information on how to use queries with this endpoint, see our [service 
   }
 }
 ```
+<a name="delete"/>
 
 ## [DELETE] /players/{player id}
 #### Remove an existing player
@@ -155,6 +170,7 @@ For more information on how to use queries with this endpoint, see our [service 
   }
 }
 ```
+<a name="get_roles"/>
 
 ## [GET] players/roles
 #### Get the roles for all players
@@ -179,6 +195,7 @@ For more information on how to use queries with this endpoint, see our [service 
   }
 }
 ```
+<a name="update_roles"/>
 
 ## [PUT] players/{player id}/roles
 #### Get the roles for all players
