@@ -6,7 +6,12 @@
 *Request Body*
 ```
 {
-
+  email: string;
+  epithet?: string;
+  favoriteColors?: string[];
+  id: string;
+  name: string;
+  userName: string;
 }
 ```
 
@@ -22,7 +27,12 @@
 {
   status: number;
   data: {
-
+    colors: string[];
+    displayName?: string;
+    email: string;
+    epithet: string;
+    id: string;
+    userName: string;
   }
 }
 ```
@@ -33,7 +43,11 @@
 *Request Body*
 ```
 {
-
+  email?: string;
+  epithet?: string;
+  favoriteColors?: string[];
+  name?: string;
+  userName?: string;
 }
 ```
 
@@ -49,7 +63,12 @@
 {
   status: number;
   data: {
-
+    colors: string[];
+    displayName?: string;
+    email: string;
+    epithet: string;
+    id: string;
+    userName: string;
   }
 }
 ```
@@ -61,12 +80,11 @@
 
 For more information on how to use queries with this endpoint, see our [service query FAQ page](https://github.com/Gnome-Lackey/mtglm-docs/wiki/Service-Query-FAQ) in the wiki.
 
-| Parameter   | Data type          | Examples                                                                                                                              |
-| ----------- | ------------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
-| winners     | string OR string[] | ?winners=12345678-1234-1234-1234-123456789011 <br> ?winners\|=12345678-1234-1234-1234-123456789011,?12345678-1234-1234-1234-123456789011 |
-| losers      | string OR string[] | ?losers=12345678-1234-1234-1234-123456789011 <br> ?losers\|=12345678-1234-1234-1234-123456789011,?12345678-1234-1234-1234-123456789011   |
-| season      | string             | ?season=12345678-1234-1234-1234-123456789011                                                                                          |
-| seasonPoint | boolean            | ?seasonPoint=true                                                                                                                     |
+| Parameter   | Data type | Examples                                     |
+| ----------- | --------- | -------------------------------------------- |
+| name        | string    | ?name=liliana Vess                           |
+| userName    | string    | ?userName=Vess2Impress                       |
+| season      | string    | ?season=12345678-1234-1234-1234-123456789011 |
 
 *Request Headers*
 ```
@@ -81,7 +99,12 @@ For more information on how to use queries with this endpoint, see our [service 
   status: number;
   data: [
     {
-
+      colors: string[];
+      displayName?: string;
+      email: string;
+      epithet: string;
+      id: string;
+      userName: string;
     },
     ...
   ]
@@ -103,7 +126,12 @@ For more information on how to use queries with this endpoint, see our [service 
 {
   status: number;
   data: {
-
+    colors: string[];
+    displayName?: string;
+    email: string;
+    epithet: string;
+    id: string;
+    userName: string;
   }
 }
 ```
