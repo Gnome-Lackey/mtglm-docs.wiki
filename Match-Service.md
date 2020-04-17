@@ -2,7 +2,7 @@
 
 [POST Match](#post)<br>
 [PUT Match](#put)<br>
-[QUERY Matches](#query)<br>
+[GET All Matches](#query)<br>
 [GET Match](#get)<br>
 [DELETE Match](#delete)<br>
 
