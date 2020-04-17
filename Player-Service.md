@@ -155,3 +155,58 @@ For more information on how to use queries with this endpoint, see our [service 
   }
 }
 ```
+
+## [GET] players/roles
+#### Get the roles for all players
+
+*Request Headers*
+```
+{
+  Authorization: Bearer Identity Token;
+}
+```
+
+*Response Body*
+```
+{
+  status: number;
+  data: {
+    displayName?: string;
+    email: string;
+    id: string;
+    userName: string;
+    role: string;
+  }
+}
+```
+
+## [PUT] players/{player id}/roles
+#### Get the roles for all players
+
+*Request Body*
+```
+{
+  role: string;
+}
+```
+
+*Request Headers*
+```
+{
+  Authorization: Bearer Identity Token;
+}
+```
+
+*Response Body*
+```
+{
+  status: number;
+  data: {
+    displayName?: string;
+    email: string;
+    id: string;
+    userName: string;
+    role: string;
+  }
+}
+```
