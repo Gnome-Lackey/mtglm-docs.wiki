@@ -82,8 +82,8 @@ For more information on how to use queries with this endpoint, see our [service 
 
 | Parameter   | Data type | Examples                                     |
 | ----------- | --------- | -------------------------------------------- |
-| name        | string    | ?name=liliana Vess                           |
-| userName    | string    | ?userName=Vess2Impress                       |
+| name        | string    | ?name=liliana                                |
+| userName    | string    | ?userName=ofTheVeil                          |
 | season      | string    | ?season=12345678-1234-1234-1234-123456789011 |
 
 *Request Headers*
